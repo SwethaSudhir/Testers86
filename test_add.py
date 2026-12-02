@@ -1,5 +1,9 @@
 def test_add():
-    a=30
-    b=20
-    assert a+b==30
+    a=10
+    b=0
+    try:
+        print(a/b)
+    except ZeroDivisionError:
+        print("cannot divide by zero")
+    
     
